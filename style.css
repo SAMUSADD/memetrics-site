@@ -1,0 +1,53 @@
+:root{
+  --ink:#0b1220; --muted:#6b7280;
+  --border:#e5e7eb; --panel:#fafafa;
+  --g1:#3B82F6; --g2:#00E5FF; --g3:#34D399;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1.2rem 2rem;border-bottom:1px solid var(--border);position:sticky;top:0;background:#fff
+}
+.logo{
+  font-weight:800;font-size:1.25rem;
+  background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent
+}
+nav a{margin:0 1rem;color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.cta{background:#f3f4f6;padding:.55rem 1rem;border-radius:.7rem;text-decoration:none;color:var(--ink)}
+.cta:hover{background:#e5e7eb}
+
+.hero{text-align:center;padding:5rem 1.5rem}
+.hero h1{font-size:2.6rem;margin:.25rem 0}
+.hero p{max-width:720px;margin:0 auto 1.6rem;color:#4b5563}
+.button{
+  display:inline-block;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));
+  color:#fff;padding:.85rem 1.4rem;border-radius:.85rem;text-decoration:none;font-weight:700
+}
+.button:hover{opacity:.92}
+
+.features{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.2rem;max-width:1000px;margin:2rem auto;padding:0 1.5rem
+}
+.card{
+  border:1px solid var(--border);border-radius:1rem;padding:1.3rem;background:var(--panel);text-align:center
+}
+.card h3{margin:.25rem 0 .35rem}
+
+.how,.model,.contact{max-width:900px;margin:2.5rem auto;padding:0 1.5rem}
+.how h2,.model h2,.contact h2{margin-bottom:.6rem}
+.how ol{color:#4b5563}
+.model ul{color:#4b5563}
+
+form{display:grid;gap:.7rem}
+input,textarea{
+  padding:.9rem;border:1px solid var(--border);border-radius:.8rem;font:inherit;background:#fff
+}
+.sent{display:none;color:#059669;margin-top:.4rem}
+
+footer{text-align:center;padding:1rem;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem}

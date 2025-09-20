@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeMetrics — Dynamic Value Identity</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">MeMetrics</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#how">How It Works</a>
+      <a href="#model">Business Model</a>
+    </nav>
+    <a class="cta" href="#contact">Request Access</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your Value, Measured.</h1>
+      <p>MeMetrics computes a transparent, explainable <strong>DVI score (300–900)</strong> to unlock micro-loans, jobs, and scholarships.</p>
+      <a class="button" href="https://huggingface.co/spaces/YOURSPACE" target="_blank" rel="noopener">Try Live DVI</a>
+    </section>
+
+    <section id="features" class="features">
+      <div class="card">
+        <h3>Explainable</h3>
+        <p>Top drivers show <em>why</em> the score moved (skills, learning pace, projects, optional finance).</p>
+      </div>
+      <div class="card">
+        <h3>Privacy-first</h3>
+        <p>Financial signals are optional and user-controlled. Data is yours.</p>
+      </div>
+      <div class="card">
+        <h3>Opportunity unlocks</h3>
+        <p>Scholarships, internships, and micro-finance matched to real potential.</p>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <h2>How it works</h2>
+      <ol>
+        <li>Connect learning + skills (and optional bank data like Revolut or Intesa Sanpaolo).</li>
+        <li>Our model computes your DVI and explains the drivers.</li>
+        <li>Partners use the DVI to make better, fairer decisions.</li>
+      </ol>
+    </section>
+
+    <section id="model" class="model">
+      <h2>Business model</h2>
+      <ul>
+        <li>B2B API subscription for banks/employers/scholarships</li>
+        <li>Per-decision fee (risk-adjusted)</li>
+        <li>Success fee on disbursed micro-loans</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block'">
+        <input required placeholder="Name" />
+        <input required type="email" placeholder="Email" />
+        <textarea required rows="4" placeholder="Message"></textarea>
+        <button class="button" type="submit">Send</button>
+        <div id="sent" class="sent">Thanks! We’ll get back to you soon.</div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> MeMetrics</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
